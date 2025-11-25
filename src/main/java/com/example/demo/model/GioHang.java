@@ -16,7 +16,7 @@ public class GioHang {
 
         if (chiTiet != null) {
             chiTiet.setSoLuong(chiTiet.getSoLuong() + soLuong);
-        } else {
+        } else {    
             chiTiet = new ChiTietGioHang();
             chiTiet.setSanPham(sanPham);
             chiTiet.setSoLuong(soLuong);
